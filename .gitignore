@@ -1,0 +1,5 @@
+# Never committed: secrets, the daily journal
+.env
+*.env
+.claude/
+journal/
