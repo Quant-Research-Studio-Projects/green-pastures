@@ -1,6 +1,6 @@
 # Quant Research Studio: the reading plan
 
-A self-taught path from statistics to a tested mean-reversion swing-trading system for stocks and
+A path from statistics to a tested mean-reversion swing-trading system for stocks and
 crypto, with free tools only. Python for the strategy (signals, backtest), Kotlin + Spring Boot
 for data and orders, Alpaca for both markets: see `architecture.md` in the
 [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants).
@@ -8,8 +8,7 @@ for data and orders, Alpaca for both markets: see `architecture.md` in the
 Final project: **Mean Reversion Trading System**, based on Howard Bandy's book of the same name.
 Read it for the ideas; rebuild the logic yourself instead of using his AmiBroker/AFL code.
 
-Site: [quantresearch.studio](https://quantresearch.studio). Plan: [STUDIO.md](STUDIO.md). Read
-every day, check the market every Saturday, and build, test or post when something comes up.
+Site: [quantresearch.studio](https://quantresearch.studio). Read every day, check the market every Saturday, and build, test or post when something comes up.
 
 ## How to use this repo
 
@@ -28,7 +27,7 @@ search link; check the library or O'Reilly first.
 - [08-infrastructure.md](08-infrastructure.md)
 - [09-specialize.md](09-specialize.md)
 - [signals.md](signals.md) — how you'll know it's working
-- [Knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants) — notes and cheat sheets, in their own repo
+- [Knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants) — short notes from the reading, in their own repo
 
 ## Pace
 
