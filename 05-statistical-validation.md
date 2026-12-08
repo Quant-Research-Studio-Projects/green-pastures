@@ -21,7 +21,7 @@
 1. Split the data: in-sample (e.g. first 70%), out-of-sample (last 30%). Tune only on in-sample.
 2. Run the tuned system out-of-sample. A big drop in results out-of-sample means overfitting.
 3. Walk-forward loop: tune on a rolling window, test on the next unseen window, roll forward.
-4. Run Monte Carlo on the trade list (shuffle order, resample with replacement): a range of outcomes, not one lucky sequence.
+4. Run Monte Carlo: build many random trade lists from your trades, where the same trade can come up twice. This gives a range of results instead of one.
 
 ## Milestone
 

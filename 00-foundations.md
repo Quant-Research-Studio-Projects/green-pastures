@@ -18,8 +18,9 @@
 
 1. What does "statistically significant" mean, and why doesn't it mean "will keep working"?
 
-It means a result probably wasn't luck, on the past data tested. It says nothing about the
-future: overfitting, regime change, or whether the effect is big enough to matter.
+A result is statistically significant when a pattern or difference in your data is unlikely to
+have happened by random chance alone. It only covers the past, so it doesn't mean the rules will
+keep working.
 
 ## Milestone
 
