@@ -14,8 +14,8 @@
 
 ## Read
 
-1. *Python Machine Learning By Example* (4th ed.) — Yuxi (Hayden) Liu — [Amazon](https://www.amazon.co.uk/s?k=Python+Machine+Learning+By+Example+Yuxi+Liu). Read first. General machine learning, not finance: chapters 1, 5 and 6 (stock prices with regression, then neural networks). Notes: `machine-learning-notes.md` in the [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants). Any model result stays in-sample until Phase 05 checks it.
-2. *Algorithmic Trading: Winning Strategies and Their Rationale* — Ernest Chan — [Amazon](https://www.amazon.co.uk/s?k=Algorithmic+Trading+Ernest+Chan+Winning+Strategies). For the momentum/pairs contrast. Read while building. Notes: `algorithmic-trading-notes.md` in the [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants).
+1. *Python Machine Learning By Example* (4th ed.) — Yuxi (Hayden) Liu — [Amazon](https://www.amazon.co.uk/s?k=Python+Machine+Learning+By+Example+Yuxi+Liu). Read first. General machine learning, not finance: chapters 1, 5 and 6 (stock prices with regression, then neural networks). Notes go in `machine-learning-notes.md` in the [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants). Any model result stays in-sample until Phase 05 checks it.
+2. *Algorithmic Trading: Winning Strategies and Their Rationale* — Ernest Chan — [Amazon](https://www.amazon.co.uk/s?k=Algorithmic+Trading+Ernest+Chan+Winning+Strategies). For the momentum/pairs contrast. Read while building. Notes go in `algorithmic-trading-notes.md` in the [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants).
 
 ## Free tools
 

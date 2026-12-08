@@ -15,7 +15,7 @@ Stack and data layout: `architecture.md` in the [knowledge notes](https://github
 
 ## Free tools
 
-- Alpaca Market Data API — free stock and crypto bars with the same keys as your paper account. Endpoints and gotchas: `alpaca-kraken-api-notes.md` in the [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants)
+- Alpaca Market Data API — free stock and crypto bars with the same keys as your paper account. Endpoints and what to watch out for: `alpaca-kraken-api-notes.md` in the [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants)
 - Kotlin + Spring Boot (`RestClient`) — no SDK needed, it's plain REST
 
 ## Steps
