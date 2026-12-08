@@ -2,7 +2,7 @@
 
 **Goal:** run the system for real, starting with money that can't hurt.
 
-**Timing:** a hard minimum of ~3 months wall-clock. More hours don't speed it up; the market has to produce enough trades.
+**Timing:** at least 3 months, so the system has time to make enough trades. More hours don't speed it up.
 
 ## Learn
 
@@ -16,9 +16,9 @@
 
 ## Steps
 
-1. Turn the Phase 04 Python signal code into a small service (e.g. FastAPI) answering "what should I trade today?". Same code the backtest used, not a copy.
-2. Spring Boot app: call it daily, check the Phase 06 risk limits, send orders to Alpaca paper.
-3. Run for at least 3 months. Don't touch parameters mid-run.
+1. Turn the Phase 04 Python rules into a small service (FastAPI) that answers "any entries for this ticker on this system?". The same rules the backtest uses, not a copy.
+2. trade-plumber (Spring Boot): ask the service every day, check the Phase 06 risk limits, send orders to Alpaca paper.
+3. Run without changing any settings mid-run.
 4. Journal every trade: entry reason, exit reason, what happened.
 5. At the end, compare with backtest expectations (win rate, avg win/loss, drawdown). Investigate any big gap.
 

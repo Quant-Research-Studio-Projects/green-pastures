@@ -1,15 +1,9 @@
 # Signals — how you'll know it's working
 
-Markers that separate a system you can trust from one that merely
-backtested well.
+Signs of a system to trust, not just one that backtested well.
 
-- [ ] You can state your edge in one sentence, without hand-waving at "the
-      market being inefficient."
-- [ ] You know your strategy's worst historical drawdown before you risk a
-      cent of live capital on it.
-- [ ] You've watched a strategy fail out-of-sample and diagnosed exactly
-      why, rather than shrugging and re-optimizing.
-- [ ] Every trade has a written reason attached — the journal, not memory,
-      is the record you trust.
-- [ ] You'd be comfortable explaining the system to another person and
-      defending every parameter choice.
+- [ ] You can say in one sentence why the system works.
+- [ ] You know its worst past drawdown before any real money goes in.
+- [ ] You've seen a strategy fail out-of-sample and found out why, instead of just re-tuning it.
+- [ ] Every trade has a written reason: the journal is the record, not memory.
+- [ ] You can explain the system to someone else and give a reason for every parameter.

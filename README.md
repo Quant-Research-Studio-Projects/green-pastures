@@ -16,12 +16,12 @@ the milestone when it's done.
 - [01-market-mechanics.md](01-market-mechanics.md) — done
 - [02-programming-data-pipeline.md](02-programming-data-pipeline.md) — done
 - [03-strategy-families.md](03-strategy-families.md) — in progress
-- [04-build-the-system.md](04-build-the-system.md) — the system
+- [04-build-the-system.md](04-build-the-system.md) — the system, in progress
 - [05-statistical-validation.md](05-statistical-validation.md)
 - [06-risk-position-sizing.md](06-risk-position-sizing.md)
 - [07-paper-trading-live.md](07-paper-trading-live.md)
 - [08-infrastructure.md](08-infrastructure.md)
 - [09-specialize.md](09-specialize.md)
 - [signals.md](signals.md) — how you'll know it's working
-- [alpaca-doc.md](alpaca-doc.md) — Alpaca API notes
+- [alpaca-doc.md](alpaca-doc.md) — Alpaca links and keys
 - [Knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants) — short notes from the reading, in their own repo

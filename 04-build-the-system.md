@@ -1,6 +1,8 @@
-# Phase 04 — Build the System (the final project)
+# Phase 04 — Build the System
 
-**Goal:** turn the Phase 03 one-pager into code: a signal generator plus a backtest engine that scores it. This is the "Mean Reversion Trading System" deliverable.
+**Status: in progress.**
+
+**Goal:** turn the Phase 03 rules into a system: signals, plus a backtest that scores them.
 
 ## Learn
 
@@ -12,12 +14,12 @@
 
 ## Read
 
-1. *Python Machine Learning By Example* (4th ed.) — Yuxi (Hayden) Liu — [Amazon](https://www.amazon.co.uk/s?k=Python+Machine+Learning+By+Example+Yuxi+Liu). Moved here from Phase 09 (user, 2026-12-05). Read first, before Chan: machine learning in Python helps the job search. General ML, not finance: read for how it works, not trading advice. Chapters 1 (skim if scikit-learn/PyTorch is rusty), 5 and 6 (stock prices with regression, then ANNs). ~120 of 518 pages ≈ **8 days**. Read more chapters if it helps with jobs. Notes go in `machine-learning-notes.md` in the [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants). Any model result stays in-sample until Phase 05 checks it: say so on the site and on X.
-2. *Algorithmic Trading: Winning Strategies and Their Rationale* — Ernest Chan — [Amazon](https://www.amazon.co.uk/s?k=Algorithmic+Trading+Ernest+Chan+Winning+Strategies). For the momentum/pairs contrast. ~224 pages ≈ **11 days**. Read while building. Notes go in `algorithmic-trading-notes.md` in the [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants).
+1. *Python Machine Learning By Example* (4th ed.) — Yuxi (Hayden) Liu — [Amazon](https://www.amazon.co.uk/s?k=Python+Machine+Learning+By+Example+Yuxi+Liu). Read first. General machine learning, not finance: chapters 1, 5 and 6 (stock prices with regression, then neural networks). Notes: `machine-learning-notes.md` in the [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants). Any model result stays in-sample until Phase 05 checks it.
+2. *Algorithmic Trading: Winning Strategies and Their Rationale* — Ernest Chan — [Amazon](https://www.amazon.co.uk/s?k=Algorithmic+Trading+Ernest+Chan+Winning+Strategies). For the momentum/pairs contrast. Read while building. Notes: `algorithmic-trading-notes.md` in the [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants).
 
 ## Free tools
 
-- Python (`pandas`): indicators, signals, a hand-rolled bar-by-bar backtest loop. Hand-rolling teaches more than a framework the first time. Write the signal code so the backtest and the live service (Phase 07) call the same functions (`architecture.md` in the [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants)).
+- Python (`pandas`): indicators, signals and a bar-by-bar backtest written by hand, which teaches more than a framework. The backtest and the live service (Phase 07) use the same rules.
 - `matplotlib` for report charts.
 - `vectorbt` (optional, later): fast parameter sweeps once the hand-rolled version works.
 
