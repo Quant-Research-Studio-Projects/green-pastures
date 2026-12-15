@@ -12,7 +12,7 @@
 
 ## Read (1 hr/day, one notes file per book)
 
-1. *Mean Reversion Trading Systems* — Howard Bandy — [Amazon](https://www.amazon.co.uk/s?k=Mean+Reversion+Trading+Systems+Howard+Bandy). Read first: it's the base of the system. Read it for the design and testing ideas. Its AmiBroker AFL formulas are rebuilt in Python.
+1. *Mean Reversion Trading Systems* — Howard Bandy — [Amazon](https://www.amazon.co.uk/s?k=Mean+Reversion+Trading+Systems+Howard+Bandy). Read first: it's the base of the system. Read it for the design and testing ideas. Its AmiBroker AFL formulas are rebuilt in Python. Done 2026-12-10.
 2. *Advanced Stocks Analysis – A Fundamentalist Approach* — Luciano Storelli — [Amazon](https://www.amazon.co.uk/dp/B0C5YQLBZ5). Fundamental analysis (financial statements, valuation), not quant. Notes go in `fundamentals-notes.md` in the [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants).
 
 ## Free tools
