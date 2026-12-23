@@ -14,7 +14,7 @@
 
 ## Steps
 
-1. Move the Phase 07 app to a scheduled job (Spring `@Scheduled`, cron, …). Deploy the Python service next to it.
+1. Move the Phase 07 app to a scheduled job (Spring `@Scheduled`, cron, …). Deploy the Python scripts next to it.
 2. Log every run: data fetched, signals, orders, errors.
 3. Alert on failures (feed down, order rejected, unhandled exception). An email/Slack webhook is enough.
 4. One source of truth for strategy parameters (e.g. a shared config file), so backtest and live can't diverge.
