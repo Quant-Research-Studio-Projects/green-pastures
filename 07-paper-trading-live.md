@@ -16,8 +16,8 @@
 
 ## Steps
 
-1. Turn the Phase 04 Python rules into a small service (FastAPI) that answers "any entries for this ticker on this system?". The same rules the backtest uses, not a copy.
-2. trade-plumber (Spring Boot): ask the service every day, check the Phase 06 risk limits, send orders to Alpaca paper.
+1. Turn the Phase 04 Python rules into a small script that answers "any entries for this ticker on this system?". The same rules the backtest uses, not a copy.
+2. trade-plumber (Spring Boot): run the script every day and read its answer through a pipe, check the Phase 06 risk limits, send orders to Alpaca paper.
 3. Run without changing any settings mid-run.
 4. Journal every trade: entry reason, exit reason, what happened.
 5. At the end, compare with backtest expectations (win rate, avg win/loss, drawdown). Investigate any big gap.
