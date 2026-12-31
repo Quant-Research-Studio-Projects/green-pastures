@@ -8,10 +8,12 @@
 - Other timeframes, asset classes or strategy families (momentum, pairs/cointegration)
 - ML as another signal source. The same Phase 05 checks apply: a model that backtests well can still be overfit.
 - Kraken as a second crypto venue (more coins, deeper book): `alpaca-kraken-api-notes.md` in the [knowledge notes](https://github.com/Quant-Research-Studio-Projects/olive-plants)
+- The maths behind the models: linear algebra, calculus, probability
+
 ## Read
 
-1. *Machine Learning for Trading* (3rd ed.) — Stefan Jansen — [Amazon](https://www.amazon.co.uk/s?k=Machine+Learning+for+Trading+Stefan+Jansen). Trading strategies with ML in Python, from research to live. 826 pages: pick the chapters when we get here.
-2. *Advances in Financial Machine Learning* — Marcos López de Prado — [Amazon](https://www.amazon.co.uk/s?k=Advances+in+Financial+Machine+Learning+Lopez+de+Prado). Only once Phases 00–06 are solid, it assumes a lot.
+1. *Mathematics of Machine Learning* — Tivadar Danka — [Amazon](https://www.amazon.co.uk/dp/1837027870). The maths the next book leans on. Pick the chapters you need.
+2. *Machine Learning for Trading* (3rd ed.) — Stefan Jansen — [Amazon](https://www.amazon.co.uk/s?k=Machine+Learning+for+Trading+Stefan+Jansen). Trading strategies with ML in Python, from research to live. 826 pages: pick the chapters when we get here.
 
 ## Steps
 
